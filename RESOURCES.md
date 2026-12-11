@@ -30,7 +30,7 @@ Status: `Haven't started` - `Currently reading` - `Finished`
 
 - Cybersecurity Ops with bash
 - Think like a programmer
-- Linux by hacker eyes (Don't have english version)
+- Linux by hacker eyes (Don't have English version)
 
 ### Book Title
 
