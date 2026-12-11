@@ -61,10 +61,10 @@ For everyone else who does not have these permissions, the terminal typically di
 Full access to files and directories usually looks like this:
 Suppose you have a directory containing files, and when you enter `ls -la` in the terminal, it returns the following:
 
-`drwxrwxr-x labs`
-`drwxrwxr-x notes`
-`-rw-rw-r-- README.md`
-`-rw-rw-r-- RESOURCES.md`
+`drwxrwxr-x labs`<br>
+`drwxrwxr-x notes`<br>
+`-rw-rw-r-- README.md`<br>
+`-rw-rw-r-- RESOURCES.md`<br>
 `-rw-rw-r-- ROADMAP.md`
 
 `drwxrwxr-x` -> Owner or group | Full access         | Others | Read and execute
@@ -81,9 +81,9 @@ I also learned that each permission character has its own numerical value, which
 
 By adding these numbers together, you can create a sort of special argument for `chmod` to set the permissions you need.
 
-`rwx` = 4 + 2 + 1 = 7
-`rw-` = 4 + 2 = 6
-`r-x` = 4 + 1 = 5
+`rwx` = 4 + 2 + 1 = 7<br>
+`rw-` = 4 + 2 = 6<br>
+`r-x` = 4 + 1 = 5<br>
 `r--` = 4 = 4
 
 However, you need to be careful with the `chmod 777` command, as it grants full access to a specific file to all users on the computer.
