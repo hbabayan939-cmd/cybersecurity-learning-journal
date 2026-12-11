@@ -15,10 +15,10 @@
 Обычно полный доступ к файлам  и каталогам выглядит вот так - 
 Представим у вас есть некий каталог с файлами и в терминале при вводе `ls -la` вам терминал возврашет следующие
 
-`drwxrwxr-x labs`
-`drwxrwxr-x notes`
-`-rw-rw-r-- README.md`
-`-rw-rw-r-- RESOURCES.md`
+`drwxrwxr-x labs`<br>
+`drwxrwxr-x notes`<br>
+`-rw-rw-r-- README.md`<br>
+`-rw-rw-r-- RESOURCES.md`<br>
 `-rw-rw-r-- ROADMAP.md`
 
 `drwxrwxr-x` -> Владелец или група | Полный доступ   | Остальные | Читать и исполнять
