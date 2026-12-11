@@ -15,13 +15,13 @@
 Обычно полный доступ к файлам  и каталогам выглядит вот так - 
 Представим у вас есть некий каталог с файлами и в терминале при вводе `ls -la` вам терминал возврашет следующие
 
-`drwxrwxr-x labs`        
-`drwxrwxr-x notes`      
+`drwxrwxr-x labs`
+`drwxrwxr-x notes`
 `-rw-rw-r-- README.md`
 `-rw-rw-r-- RESOURCES.md`
 `-rw-rw-r-- ROADMAP.md`
 
-`drwxrwxr-x` -> Владелец или група | Полный доступ | Остальные | Читать и исполнять
+`drwxrwxr-x` -> Владелец или група | Полный доступ   | Остальные | Читать и исполнять
 `-rw-rw-r--` -> Владелец или група | Читать и писать | Остальные | Только читать
 
 Так же я узнал что у каждой буквы прав есть своё число, что даёт возможность использовать `chmod` более правельно 
@@ -67,7 +67,7 @@ Suppose you have a directory containing files, and when you enter `ls -la` in th
 `-rw-rw-r-- RESOURCES.md`
 `-rw-rw-r-- ROADMAP.md`
 
-`drwxrwxr-x` -> Owner or group | Full access | Others | Read and execute
+`drwxrwxr-x` -> Owner or group | Full access         | Others | Read and execute
 `-rw-rw-r--` -> Owner or group | Read and write | Others | Read only
 
 I also learned that each permission character has its own numerical value, which allows us to use `chmod` more effectively

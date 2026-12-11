@@ -9,11 +9,11 @@
 - Linux глазами хакера 
 
 ### Название книги
-- Книга: Bash и кибербезопастность
-- Автор: Пол Тронкон и Карл
-- Файл или ссылка: https://www.labirint.ru/books/745593/
+- Книга: Думай как программист
+- Автор: Антон Спрол
+- Файл или ссылка: https://www.labirint.ru/books/632684/
 - Статус: `Читаю`
-- Полезные заметки: [ссылка на заметку](notes/(10.12.26)linux-file-directory-perms.md)
+- Полезные заметки: [ссылка на заметку](notes/10-12-26-linux-file-directory-perms.md)
 
 ## Что изучить дальше
 
@@ -34,11 +34,11 @@ Status: `Haven't started` - `Currently reading` - `Finished`
 
 ### Book Title
 
-- Book: Cybersecurity Ops with bash
-- Author: Paul Troncone & Carl Albing
-- File or link: https://a.co/d/0gRt6WVV
+- Book: Think like a programmer
+- Author: Anton Spraul
+- File or link: https://archive.org/details/think-like-a-programmer
 - Status: `Currently reading`
-- Useful notes: [link to note](notes/nothing.md)
+- Useful notes: [link to note](notes/10-12-26-linux-file-directory-perms.md)
 
 ## What to Study Next
 
