@@ -17,7 +17,7 @@
 
 ----
 
-### (EN) ### (RU) He Tried to Break Me (Spoiler: He Didn't Succeed)
+### (EN) He Tried to Break Me (Spoiler: He Didn't Succeed)
 
 Today, some guy (I won't mention his name) tried with all his might to convince me that I'm doing the wrong thing.
 He started arguing with me over nothing, claiming that I don’t do anything, while he, apparently, is a “cool guy.”
