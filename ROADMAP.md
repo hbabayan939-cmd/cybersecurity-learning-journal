@@ -1,79 +1,97 @@
-# (RU) - План обучения
+# (RU) План обучения
 
-Статусы: `Не начато` - `Изучаю` - `Повторить` - `Освоено`
+Статусы: `Не начато` · `Изучаю` · `Повторить` · `Освоено`
 
-## Основы компьютера и Linux
+## Компьютер и Linux
 
-|         Уроки/Пункты         |      Статус     |
-|------------------------------|-----------------|
-| Навигация по файлам и папкам |   `Освоено`     |
-| Пользователи и права доступа |   `Повторить`   |
-| Процессы и службы            |   `Повторить`   |
-| Основные команды терминала   |   `Освоено`     | 
+| Тема | Статус |
+|---|---|
+| Навигация по файлам и каталогам | `Освоено` |
+| Пользователи и права доступа | `Освоено` |
+| Процессы и службы | `Освоено` |
+| Основные команды терминала | `Освоено` |
 
 ## Сети
 
-- IP-адреса и порты
-- DNS
-- TCP и UDP
-- HTTP и HTTPS
+| Тема | Статус |
+|---|---|
+| Интернет-протоколы и модель OSI | `Изучаю` |
+| IP-адреса и порты | `Изучаю` |
+| TCP и UDP | `Изучаю` |
+| HTTP и HTTPS | `Изучаю` |
+| DNS | `Не начато` |
+
+В конспекте об интернет-протоколах описаны уровни OSI и мой опыт работы с HTTP/HTTPS, SSH, TCP, IP и ICMP. Это текущая тема обучения, а не отметка о полном освоении сетей.
 
 ## Программирование
 
- Основы Python, C++ и Bash
- Переменные, условия, циклы и функции
- Читать простые скрипты и разбираться в ошибках
+| Тема | Статус |
+|---|---|
+| Основы Python, C++ и Bash | `Освоено` |
+| Переменные, условия, циклы и функции | `Освоено` |
+| Чтение простых скриптов и разбор ошибок | `Изучаю` |
 
 ## Основы безопасности
 
- Аутентификация и контроль доступа
- Обновления и уязвимости
- Основы веб-безопасности
- Безопасная практика в учебных лабораториях
+| Тема | Статус |
+|---|---|
+| Аутентификация и контроль доступа | `Не начато` |
+| Обновления и уязвимости | `Не начато` |
+| Основы веб-безопасности | `Не начато` |
+| Безопасная практика в учебных лабораториях | `Не начато` |
 
 ## Что изучаю сейчас
 
-- Тема: Как компьютер работает изнутри 
-- Почему выбрал её: Основа всего ИБ и програмирования
-- Следующий небольшой шаг: Написание небольшого скрипта в качестве практики 
+- Тема: интернет-протоколы и модель OSI.
+- Уже знакомлюсь с: HTTP/HTTPS, SSH, TCP, IP и ICMP.
+- Следующий шаг: лучше разобраться в роли каждого протокола и в том, как они взаимодействуют при передаче данных.
 
---------------------------------------------------------------------------------------
+---
 
-# (EN) - Learning Plan
+# (EN) Learning Roadmap
 
-Statuses: `Not Started` - `Studying` - `Review` - `Mastered`
+Statuses: `Not Started` · `Studying` · `Review` · `Mastered`
 
 ## Computer and Linux Basics
 
-|         Lessons/Topics        |      Status     |
-|-------------------------------|-----------------|
-| Navigating Files and Folders  |    `Mastered`   |
-| Users and Access Rights       |    `Review`     |
-| Processes and Services        |    `Review`     |
-| Basic Terminal Commands       |    `Mastered`   |
+| Topic | Status |
+|---|---|
+| Navigating files and directories | `Mastered` |
+| Users and access permissions | `Mastered` |
+| Processes and services | `Mastered` |
+| Basic terminal commands | `Mastered` |
 
 ## Networking
 
-- IP Addresses and Ports
-- DNS
-- TCP and UDP
-- HTTP and HTTPS
+| Topic | Status |
+|---|---|
+| Internet protocols and the OSI model | `Studying` |
+| IP addresses and ports | `Studying` |
+| TCP and UDP | `Studying` |
+| HTTP and HTTPS | `Studying` |
+| DNS | `Not Started` |
+
+My internet protocols note describes the OSI layers and my experience with HTTP/HTTPS, SSH, TCP, IP, and ICMP. Networking is still in progress; this does not mean I have mastered the subject.
 
 ## Programming
 
- Python, C++ and Bash Basics
- Variables, Conditions, Loops, and Functions
- Reading Simple Scripts and Debugging Errors
+| Topic | Status |
+|---|---|
+| Python, C++, and Bash basics | `Mastered` |
+| Variables, conditions, loops, and functions | `Mastered` |
+| Reading simple scripts and debugging errors | `Studying` |
 
 ## Security Basics
 
- Authentication and Access Control
- Updates and Vulnerabilities
- Web Security Basics
- Secure Practices in Lab Environments
+| Topic | Status |
+|---|---|
+| Authentication and access control | `Not Started` |
+| Updates and vulnerabilities | `Not Started` |
+| Web security basics | `Not Started` |
+| Safe practice in training labs | `Not Started` |
 
 ## What I’m Learning Now
 
-- Topic: How a Computer Works Internally
-- Why I chose it: The foundation of all cybersecurity and programming
-- Next small step: Writing a short script as a practice exercise
+- Topic: Internet protocols and the OSI model.
+- Already exploring: HTTP/HTTPS, SSH, TCP, IP, and ICMP.
+- Next step: understand each protocol’s role and how protocols work together to transfer data.

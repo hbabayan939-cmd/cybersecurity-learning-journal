@@ -52,7 +52,7 @@ I’ve been using a Linux-based computer for about a year, but it was only relat
 The simplest and most basic command, `ls -la`—which displays these characters (depending on which files or directories are in the directory)—helped me understand what I can do with specific files.
 
 <div>
-    <img src="./assets/screenshots/directory-perms.jpg" alt="directory-perms">
+    <img src="../assets/screenshots/directory-perms.jpg" alt="directory-perms">
 </div>
 
 Only the owner or a specific group of people can have full access to a file or directory.
