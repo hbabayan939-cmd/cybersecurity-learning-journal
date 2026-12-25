@@ -17,17 +17,16 @@ systemctl --user daemon-reload
 После чего я уже запустил свою службу и проверил его состояние (статус). Вывод длинный поэтому я прикрепил скриншот с терминала.
 
 <div>
-    <img src="./assets/screenshots/costom-unit-for-systemd.jpg" alt="timewriter status">
+    <img src="../assets/screenshots/costom-unit-for-systemd.jpg" alt="timewriter status">
 </div>
 
 Вывод показал что служба работает и уже запушена. Служба записывает дату и время с задержкой в 10 секунд.
 Используя команду `cat` я посмотрел запись логов и убедился что всё работает корректно.
+Так же служба имеет функцию при котором после падение он перезапускается.
 
 <div>
-    <img src="./asstes/screenshots/cotom-unit-for-systemd-log.jpg" alt="timewriter log">
+    <img src="../assets/screenshots/costom-unit-for-systemd-log.jpg" alt="timewriter log">
 </div>
-
-Так же служба имеет функцию при котором после падение он перезапускается.
 
 ---
 
@@ -48,8 +47,12 @@ systemctl --user daemon-reload
 ```
 
 After that, I started my service and checked its status using the `status` command. Since the output was quite long, I attached a screenshot from the terminal.
-![timewriter status](./assets/screenshots/costom-unit-for-systemd.jpg)
+<div>
+    <img src="../assets/screenshots/costom-unit-for-systemd.jpg" alt="timewriter status">
+</div>
 The output showed that the service was running successfully. The service writes the current date and time to the log file every 10 seconds.
 I used the `cat` command to view the log entries and verify that everything was working correctly.
-![timewriter log](./assets/screenshots/cotom-unit-for-systemd-log.jpg)
 The service also has a restart feature: if it crashes, systemd automatically restarts it.
+<div>
+    <img src="../assets/screenshots/costom-unit-for-systemd-log.jpg" alt="timewriter log">
+</div>
