@@ -7,7 +7,6 @@
 ## Цель и что я узнал
 
 Во время практики я проверял локальный адрес `127.0.0.1` и домен `example.com`. Сканируйте только собственные системы и цели, на проверку которых у вас есть явное разрешение.
-
 Я попробовал базовый запуск Nmap:
 
 ```bash
@@ -16,7 +15,6 @@ nmap 127.0.0.1
 ```
 
 Также я познакомился с параметрами `-p` (выбор портов), `-p-` (порты-1-65535), `-A` (набор расширенных проверок, включая определение версий служб и ОС), `-sn` (обнаружение хостов без сканирования портов) и `-F` (быстрое сканирование ограниченного списка распространённых портов).
-
 Я научился запускать сканирование для конкретной цели, задавать нужные порты и разбирать базовый вывод. Знакомство с инструментом заняло около 15-20 минут. Я выбрал Nmap как понятный инструмент для первых сетевых упражнений.
 
 ## Сканирование выбранных TCP-портов
@@ -29,7 +27,7 @@ nmap -p 22,80,443 127.0.0.1
 - **Как работает:** без явного параметра типа сканирования Nmap обычно использует SYN-сканирование (`-sS`), если у процесса достаточно прав для отправки пакетов. Иначе он использует TCP connect-сканирование (`-sT`), которое вызывает системную функцию `connect()` и устанавливает TCP-соединение. При SYN-сканировании SYN/ACK обычно означает, что порт открыт, а RST - что порт закрыт; отсутствие ответа или некоторые ICMP-ошибки могут означать, что порт фильтруется. По приведённой команде нельзя установить, какой именно тип сканирования выбрал Nmap: это зависит от прав запуска и среды.
 - **Результат:**
 
-```text
+```bash
 Starting Nmap 7.95 ( https://nmap.org ) at 2026-12-14 22:47 +04
 Nmap scan report for localhost (127.0.0.1)
 Host is up (0.00010s latency).
@@ -64,7 +62,6 @@ Nmap done: 1 IP address (1 host up) scanned in 0.03 seconds
 ## Goal and what I learned
 
 During this practice, I checked the loopback address `127.0.0.1` and the `example.com` domain. Scan only systems you own or targets you have explicit permission to test.
-
 I tried running Nmap with basic commands:
 
 ```bash
@@ -73,7 +70,6 @@ nmap 127.0.0.1
 ```
 
 I also learned about the `-p` option (select ports), `-p-` (ports 1-65535), `-A` (a set of advanced checks, including service version and OS detection), `-sn` (host discovery without port scanning), and `-F` (a fast scan of a limited list of common ports).
-
 I learned how to scan a specific target, choose ports, and read basic output. It took me about 15–20 minutes to get familiar with the tool. I chose Nmap as an approachable tool for my first networking exercises.
 
 ## Scanning selected TCP ports
@@ -86,7 +82,7 @@ nmap -p 22,80,443 127.0.0.1
 - **How it works:** unless a scan type is specified, Nmap usually uses a SYN scan (`-sS`) when the process has sufficient privileges to send raw packets. Otherwise, it uses a TCP connect scan (`-sT`), which calls the system function `connect()` to establish a TCP connection. In a SYN scan, SYN/ACK usually means the port is open, while RST means it is closed; no response or certain ICMP errors can mean the port is filtered. The command shown does not reveal which scan type Nmap selected; that depends on the launch privileges and environment.
 - **Result:**
 
-```text
+```bash
 Starting Nmap 7.95 ( https://nmap.org ) at 2026-12-14 22:47 +04
 Nmap scan report for localhost (127.0.0.1)
 Host is up (0.00010s latency).

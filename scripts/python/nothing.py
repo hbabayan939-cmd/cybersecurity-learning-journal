@@ -1,1 +1,1 @@
-print("In future they will be a scripts in python")
+print(""In future there will be a script in Python)
